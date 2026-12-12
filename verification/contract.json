@@ -1,0 +1,8 @@
+{
+  "scope": "内存换行整数数据源，按批读取、CRLF、末行无换行和可恢复的字节偏移，单批 128 行以内。",
+  "domain": "8 个可能出错的位置和 1 至 8 行批次大小组合，核对失败不消费。",
+  "mutant": [
+    "    while tmp.next < s.len && tmp.n < limit {",
+    "    while tmp.next < s.len && tmp.n + 1 < limit {"
+  ]
+}
